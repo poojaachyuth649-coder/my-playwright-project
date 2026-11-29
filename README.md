@@ -34,6 +34,12 @@ Run only the W3Schools POM test in Chromium:
 npx.cmd playwright test tests/w3schools.spec.ts --project=chromium
 ```
 
+Run the Python tutorial navigation test in Chromium:
+
+```powershell
+npx.cmd playwright test tests/python-tutorial.spec.ts --project=chromium
+```
+
 ## CI
 
 GitHub Actions runs the Playwright suite on pushes and pull requests targeting
